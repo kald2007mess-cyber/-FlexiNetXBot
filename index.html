@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17152e">
+  <meta name="description" content="FlexiNetXBot — لوحة التحكم">
+  <title>FlexiNetXBot</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div class="brand-mark" aria-hidden="true">F</div>
+      <div class="brand-copy"><strong>FlexiNetXBot</strong><span>لوحة التحكم</span></div>
+      <span class="status-dot" title="متصل"></span>
+    </header>
+    <section class="page-content" aria-live="polite">
+      <div class="welcome-card">
+        <span class="eyebrow">مرحباً بك</span>
+        <h1 id="page-title">الرئيسية</h1>
+        <p>كل أدواتك في مكان واحد.</p>
+        <div class="welcome-orbit" aria-hidden="true"><span>F</span></div>
+      </div>
+      <section class="content-card" id="page-panel">
+        <div class="card-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg>
+        </div>
+        <h2>أهلاً بك في FlexiNetXBot</h2>
+        <p>اختر أحد الأقسام من شريط التنقل بالأسفل للمتابعة.</p>
+      </section>
+    </section>
+    <nav class="bottom-nav" aria-label="التنقل الرئيسي">
+      <button class="nav-item" type="button" data-tab="profile" aria-label="الحساب" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0"/></svg>
+      </button>
+      <button class="nav-item" type="button" data-tab="add" aria-label="إضافة مستخدم" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M18 8v8m-4-4h8"/></svg>
+      </button>
+      <button class="nav-item nav-home active" type="button" data-tab="home" aria-label="الرئيسية" aria-pressed="true">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg>
+      </button>
+      <button class="nav-item" type="button" data-tab="notes" aria-label="الملاحظات" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8m-8 4h8"/></svg>
+      </button>
+      <button class="nav-item" type="button" data-tab="mobile" aria-label="الهاتف" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2.5"/><path d="M10 18h4"/></svg>
+      </button>
+    </nav>
+  </main>
+  <script src="./app.js" defer></script>
+</body>
+</html>
